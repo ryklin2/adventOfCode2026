@@ -1,18 +1,25 @@
-use::std::env;
+std::collections::HashMap;
 use std::fs;
 
 fn main() {
     let commands = HashMap::from([
-        ('r', 1)
-        ('o', 2)
-    ])
+        ('r', 0),
+        ('o', 1),
+        ('y', 2),
+        ('g', 3),
+        ('b', 4),
+        ('v', 5)
+    ]);
 
 
-    let c = fs::read_to_string("G:\gitHubG\takehome_v3\adventOfCode2026\day2\inputday2.txt")
-        .expect("failed to find string")
-    currentchar = "r"
+    let c = fs::read_to_string(r"G:\gitHubG\takehome_v3\adventOfCode2026\day2\inputday2.txt")
+        .expect("failed to find string");
+    let mut current = 0;
+    let mut total = 0;
 
-    for char in c.iter() {
+    for ch in c.trim().chars() {
 
     }
+
+    println!("{total}");
 }
